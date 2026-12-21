@@ -23,7 +23,7 @@
         "mmmagic": "0.5.3"
     },
     "devDependencies": {
-        "@babel/core": "8.1.7",
+        "@babel/core": "8.1.8",
         "@babel/eslint-parser": "8.1.7",
         "@types/angular": "1.8.10",
         "@types/jquery": "4.0.1"
